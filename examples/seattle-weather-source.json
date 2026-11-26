@@ -1,0 +1,71 @@
+{
+  "github_blob_sha": "0f38b53bdc1c42c5e5d484f33b9d4d7b229e0e59",
+  "url": "https://github.com/vega/vega-datasets/blob/main/data/seattle-weather.csv",
+  "metadata": {
+    "name": "seattle_weather",
+    "type": "table",
+    "title": "Seattle daily weather from 2012–2015",
+    "description": "Daily weather in metric units. Transformed using `/scripts/weather.py`. \nThe categorical \"weather\" field is synthesized from multiple fields in the original dataset. \nThis data is intended for instructional purposes.",
+    "licenses": [
+      {
+        "name": "other-pd",
+        "title": "U.S. Government Dataset",
+        "path": "https://www.usa.gov/government-works"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NOAA National Climatic Data Center",
+        "path": "https://www.ncdc.noaa.gov/cdo-web/datatools/records"
+      }
+    ],
+    "path": "seattle-weather.csv",
+    "scheme": "file",
+    "format": "csv",
+    "mediatype": "text/csv",
+    "encoding": "utf-8",
+    "hash": "sha1:0f38b53bdc1c42c5e5d484f33b9d4d7b229e0e59",
+    "bytes": 48219,
+    "schema": {
+      "fields": [
+        {
+          "name": "date",
+          "type": "date",
+          "description": "Date of the weather observation"
+        },
+        {
+          "name": "precipitation",
+          "type": "number",
+          "description": "Amount of precipitation in millimeters"
+        },
+        {
+          "name": "temp_max",
+          "type": "number",
+          "description": "Maximum daily temperature in degrees Celsius"
+        },
+        {
+          "name": "temp_min",
+          "type": "number",
+          "description": "Minimum daily temperature in degrees Celsius"
+        },
+        {
+          "name": "wind",
+          "type": "number",
+          "description": "Wind speed in kilometers per hour"
+        },
+        {
+          "name": "weather",
+          "type": "string",
+          "description": "Categorical weather type synthesized from original NOAA data fields. Categories include: drizzle, rain, snow, sun, and fog.",
+          "categories": [
+            "drizzle",
+            "rain",
+            "snow",
+            "sun",
+            "fog"
+          ]
+        }
+      ]
+    }
+  }
+}

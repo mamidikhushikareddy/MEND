@@ -1,0 +1,4 @@
+order_id,order_date,customer,amount,status
+001,2026-11-01,Asha,999,paid
+002,2026-11-01,Zoe,,pending
+002,2026-11-01,Zoe,,pending

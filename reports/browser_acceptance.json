@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "checks": [
+    "Weather demo detects three affected dates despite equal totals",
+    "Invalid candidate blocks publication",
+    "Demo publishes and restores through separate UI modules",
+    "CSV wizard creates isolated whole-table workspace with arbitrary headers and string IDs",
+    "All-column comparison detects changed text and duplicate user records",
+    "User-data publication replaces target with validated source rows",
+    "Downloaded target CSV contains repaired rows and original string keys",
+    "Evidence download contains actual selected publication",
+    "Changing scope clears stale plan and publication eligibility",
+    "Selecting saved plan restores its source and comparison scope",
+    "User-data rollback restores duplicate and changed original records exactly",
+    "Workspace switching preserves separate demo and uploaded targets",
+    "All four modules fit a 390-pixel viewport",
+    "No browser JavaScript errors during demo, uploads, publication or restore"
+  ],
+  "browser": "Headless Chromium 133",
+  "platform": "Linux"
+}

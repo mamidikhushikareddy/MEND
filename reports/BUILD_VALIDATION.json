@@ -1,0 +1,50 @@
+{
+  "validation_date": "2026-11-26",
+  "revision": "Modular UI and generic CSV workspaces",
+  "reference_commit": "810b54a8b9e9f4c1d07789d52b4b0d360e31b953",
+  "platform": "Linux, Python 3.12.14, DuckDB 2.0.1",
+  "tests": {
+    "passed": 75,
+    "skipped": 1,
+    "skip_reason": "Airflow not installed"
+  },
+  "lint": "ruff check . passed",
+  "browser": {
+    "checks_passed": 14,
+    "renderer": "Chromium 133 via Playwright",
+    "report": "browser_acceptance.json"
+  },
+  "dataset_acceptance": {
+    "checks_passed": 9,
+    "report": "repair_acceptance.json"
+  },
+  "windows": "Launch commands prepared; Windows execution not tested",
+  "scope": "Local single-writer workspaces; mapped delimited text; exact all-column consistency checks; no arbitrary binary-file support",
+  "code_sha256": {
+    "src/backfill_captain.egg-info/PKG-INFO": "04f9f81e5169794aeee02340f3851674f9bff78bd068ace2eeb8e101942c4320",
+    "src/backfill_captain.egg-info/SOURCES.txt": "d84ccc5a7bea18ce09226a6f68e5028578d448732f30f90bad31d1d9743d2aad",
+    "src/backfill_captain.egg-info/dependency_links.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/backfill_captain.egg-info/entry_points.txt": "9f801b9cae787ded0da832b427817ed99570a3dba9341f87d5e42311cff07818",
+    "src/backfill_captain.egg-info/requires.txt": "6d82ee9554cac01d7ff14d77ca12cc0452a0d2fe60d92717ebdfeb8264f7798a",
+    "src/backfill_captain.egg-info/top_level.txt": "14799082be6d164ed8a7ba42097d7a8e1a51b0f64f1bbd1c05203ad2b09ef012",
+    "src/bfc/__init__.py": "7f455cbff8b697ba2ec14b3110a2e419192af3cb05396a0eb110e425421b553b",
+    "src/bfc/airflow_factory.py": "e92950041fcfdce1812480f772d87c6b374b9494dc923b512e912774280e78c3",
+    "src/bfc/cli.py": "b75692b6206edfba0e54e615802a58bc2c83d77351050d83c44efee742a81069",
+    "src/bfc/demo_task.py": "87d1ac189f1c8643685de5f8be31e1e4ce7f58e1537e147e5c6ccd2710d9cc21",
+    "src/bfc/executor.py": "362e8a8b28bef026cccf3617bccd3c923e8ef18387858f402ac0f1d1c10bfcf7",
+    "src/bfc/ledger.py": "57f3a7212ca59869fc76ed90f0e63157af697520d33eed350b769353ac5ca49e",
+    "src/bfc/log.py": "6edbbc0f650377b987b2abfdb66673fbeab09e2d68de3a7230b93a242f327a34",
+    "src/bfc/planner.py": "d3e329b8121054de4ee5e0bbf4c952525900ca219a9e85736f8f0be9321d8a74",
+    "src/bfc/reconcile.py": "dfd3d886291c8da7056acb8e912fb080ee56d3ad8eadf82e54b56be949723198",
+    "src/bfc/repair.py": "6713ccfc61db1ca359299270284d56114452c7e6a56c5e0db64fea7712d0cb3e",
+    "src/bfc/tabular.py": "d957f3378fde862690fc7e335e05e75aef388e2ae86f8cd3fdc1c5abbec22e61",
+    "src/bfc/workbench/__init__.py": "ac3d05269ff3bdbf3208a7b0eba851474d542ce3dcfdf85841fb3e1061161a51",
+    "src/bfc/workbench/server.py": "d5883ebe85aa01f6e16fe437211e68a9dbc9054072f3523f53246ebf01b7284d",
+    "src/bfc/workbench/static/app.js": "c11a434c58bfc4e73bdadb0aaad8bf1abdc46c01eb081f6c567b73e06ab873b8",
+    "src/bfc/workbench/static/architecture.html": "99040c68db571b1cc7e7409b0e0e248fe2b29df4b849c1cdab6c5205d772f5f1",
+    "src/bfc/workbench/static/bootstrap.js": "547faf38dd1e625b875e36cbd0e6f46b53c677361f65eb9b7e41199137e237a5",
+    "src/bfc/workbench/static/index.html": "8209e53d246518295623a8d5b1dd068158d3961b1e024eb33d4ecee3a3457d71",
+    "src/bfc/workbench/static/style.css": "8229a56245d9b11d49569dfd05acc5c51629dfe90ee200241595f236bc503695"
+  },
+  "package_validation": "Staged checkout startup diagnostics and all 14 browser checks passed before archiving"
+}
